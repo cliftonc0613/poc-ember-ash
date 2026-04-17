@@ -1,49 +1,99 @@
 {
   "schemaVersion": 1,
-  "layoutVariant": "classic",
+  "layoutVariant": "bold-split",
   "brand": {
-    "name": "Template Preview",
-    "tagline": "This is the Rebel Alliance agent-site-template",
-    "colors": { "primary": "#1E3A5F", "secondary": "#4A6FA5", "accent": "#D4A84B", "onPrimary": "#FFFFFF", "onSecondary": "#FFFFFF" },
-    "fonts": { "heading": "Playfair Display", "body": "Inter" }
+    "name": "Ember & Ash",
+    "tagline": "Live-Fire Tasting Menu in the Mission",
+    "colors": {
+      "primary": "#6B1A1F",
+      "secondary": "#2A1613",
+      "accent": "#E4A94A",
+      "onPrimary": "#F7EEDD",
+      "onSecondary": "#F7EEDD"
+    },
+    "fonts": {
+      "heading": "Fraunces",
+      "body": "Inter"
+    }
   },
   "content": {
     "hero": {
-      "headline": "Finally, a Website That Works as Hard as You Do",
-      "problem": "Most small business websites look outdated and fail to convert visitors into customers.",
-      "sub": "We build high-converting sites for local businesses — so you wake up to booked appointments, not a silent phone.",
-      "cta": { "label": "Get Your Free Site Review", "href": "#contact" },
-      "transitionCta": { "label": "See How It Works", "href": "#plan" }
+      "headline": "A Dinner You'll Still Be Talking About Next Year",
+      "problem": "Most restaurants play it safe — the same proteins, the same sides, the same night you'll forget about by Tuesday.",
+      "sub": "Ember & Ash is a single seven-course tasting menu cooked entirely over live fire. One seating. One menu. One unforgettable evening.",
+      "cta": {
+        "label": "Reserve a Table",
+        "href": "#contact"
+      },
+      "transitionCta": {
+        "label": "Meet the Chef",
+        "href": "#guide"
+      },
+      "image": {
+        "src": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=2000&q=80",
+        "alt": "A cast iron skillet of charred meat and vegetables over an open flame"
+      }
     },
     "services": [
-      { "name": "Custom Site Design", "description": "A site built around your business, not a generic template." },
-      { "name": "Local SEO Setup", "description": "Show up when customers in your area search for what you offer." },
-      { "name": "Speed & Performance", "description": "Fast on mobile, beautiful on desktop — no compromises." }
+      {
+        "name": "The Tasting Menu",
+        "description": "Seven courses cooked over oak and almond wood. Menu changes weekly based on what's at peak season."
+      },
+      {
+        "name": "Beverage Pairing",
+        "description": "Natural wines, low-intervention spirits, and non-alcoholic pairings built course by course by our sommelier."
+      },
+      {
+        "name": "Chef's Counter",
+        "description": "Six seats directly across from the hearth. Chef Mara cooks for you and walks you through each course as it comes off the flame."
+      },
+      {
+        "name": "Private Events",
+        "description": "Full restaurant buyouts for parties of 24-32. Custom menu development available with four weeks notice."
+      }
     ],
     "guide": {
-      "headline": "We Know How Frustrating a Bad Website Can Be",
-      "empathy": "You've worked hard to build your business. The last thing you need is a website that sends customers to your competitor.",
-      "authority": "We've built sites for 200+ local businesses and know exactly what drives calls, bookings, and walk-ins."
+      "headline": "We Cook the Way Humans Have Always Cooked",
+      "empathy": "You already know what a safe restaurant meal tastes like. Beige proteins, predictable sides, a dessert that came frozen. You want more than that — you want a meal that feels like an event.",
+      "authority": "Chef Mara Reyes trained at Etxebarri in Spain and spent a decade cooking over open fire at some of the country's most respected hearth restaurants before opening Ember & Ash in 2022. Our wood-fired kitchen is one of only a handful in California cooking without any gas or electric heat.",
+      "body": "Everything at Ember & Ash happens over flame. No induction burners. No convection ovens. No sous vide. Just oak, almond wood, and a cook who knows how to read them. The menu shifts every week because the market shifts every week — and because we think that's how food should work."
     },
-    "plan": {
-      "headline": "Here's How It Works",
-      "steps": [
-        { "title": "Tell Us About Your Business", "description": "We ask a few questions about your services, customers, and what makes you different." },
-        { "title": "We Build Your Site", "description": "In 24 hours, you get a custom site with your branding, copy, and local SEO built in." },
-        { "title": "You Start Getting Calls", "description": "Go live, share the link, and watch inquiries come in from customers who are ready to book." }
+    "successOutcomes": {
+      "headline": "What Guests Leave With",
+      "outcomes": [
+        "A meal you'll reference for years",
+        "A new understanding of what fire can do to ingredients",
+        "A bottle recommendation you'll actually follow up on",
+        "Photos you'll post and then be asked about for weeks"
       ]
     },
-    "testimonials": [],
+    "testimonials": [
+      {
+        "quote": "I've eaten at three Michelin-star restaurants this year and Ember & Ash is the only one I'm already planning to come back to.",
+        "author": "Isabella C.",
+        "role": "San Francisco"
+      },
+      {
+        "quote": "The lamb shoulder course alone was worth the flight from Los Angeles. Chef Mara is doing something no one else is.",
+        "author": "Marcus T.",
+        "role": "Los Angeles"
+      },
+      {
+        "quote": "Best dinner of the year. We sat at the chef's counter and it felt like watching a private concert.",
+        "author": "Priya & Sam R.",
+        "role": "Berkeley"
+      }
+    ],
     "contact": {
-      "phone": "(555) 123-4567",
-      "email": "hello@example.com",
-      "address": "123 Main Street, Anytown USA",
-      "hours": "Mon-Fri 9am-5pm",
-      "businessType": "LocalBusiness"
+      "phone": "(415) 555-0388",
+      "email": "reservations@emberandash.com",
+      "address": "2411 Mission Street, San Francisco, CA 94110",
+      "hours": "Wed-Sat, one seating at 7:00pm",
+      "businessType": "Restaurant"
     },
     "seo": {
-      "title": "Template Preview — Rebel Alliance",
-      "description": "agent-site-template: Next.js 15 + Tailwind v4 + shadcn/ui. Single-file site.json contract."
+      "title": "Ember & Ash — Live-Fire Tasting Menu, SF Mission",
+      "description": "Seven-course tasting menu cooked entirely over oak and almond wood in San Francisco's Mission District. One seating nightly, Wed-Sat."
     }
   }
 }
